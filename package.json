@@ -1,0 +1,9 @@
+{
+  "name": "fluentlab",
+  "private": true,
+  "scripts": {
+    "test": "node tests/engine.test.js",
+    "test:smoke": "node tests/smoke.test.js"
+  },
+  "devDependencies": { "jsdom": "^24.0.0" }
+}
